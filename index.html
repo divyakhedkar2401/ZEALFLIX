@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ZealFlix - College Media</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="left-nav">
+      <div class="logo">
+        <!-- Replace with your logo file; keep filename exact -->
+        <img src="zealflix logo.png" alt="ZealFlix Logo">
+      </div>
+    </div>
+
+    <div class="center-nav">
+      <input id="searchBar" type="text" placeholder="Search events, categories..." />
+    </div>
+
+    <div class="right-nav">
+      <button class="signin-btn">Sign In</button>
+    </div>
+  </header>
+  <!-- SIMPLE LOGIN POPUP -->
+<div id="loginBox" class="login-box">
+  <div class="login-content">
+    <h2>Sign In</h2>
+    <input type="email" id="loginEmail" placeholder="Email" required>
+    <input type="password" id="loginPass" placeholder="Password" required>
+    <button id="loginSubmit">Login</button>
+    <button id="loginClose">Cancel</button>
+  </div>
+</div>
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Welcome to ZealFlix</h1>
+      <p>Relive academic events, cultural fests, sports moments and achievements.</p>
+      <button id="exploreBtn" class="cta-btn">Explore Now</button>
+
+    </div>
+  </section>
+
+ 
+
+  <!-- ROW: Academics -->
+<section class="movie-row" data-category="Academics">
+  <h2>Academics</h2>
+   <div class="row-posters">
+      <div class="card" data-title="zeal institutes" data-video="zeal institutes.mp4">
+        <video class="card-video" src="zeal institutes.mp4" muted loop></video>
+  <div class="card-overlay"><span>Zeal Institutes</span></div>
+  </div>
+
+      <div class="card" data-title="Seminar" data-video="seminar.mp4">
+        <video class="card-video" src="Seminar.mp4" muted loop></video>
+        <div class="card-overlay"><span>Seminar</span></div>
+      </div>
+
+
+      <div class="card" data-title="Intership Opportunity" data-video="Intership Opportunity.mp4">
+        <video class="card-video" src="Intership Opportunity.mp4" muted loop></video>
+        <div class="card-overlay"><span>Intership Opportunity</span></div>
+      </div>
+
+      <div class="card" data-title="College Tour" data-video="College Tour.mp4">
+        <video class="card-video" src="College Tour.mp4" muted loop></video>
+        <div class="card-overlay"><span>College Tour</span></div>
+      </div>
+
+      <div class="card" data-title="Training and Placement" data-video="Training and Placement.mp4">
+        <video class="card-video" src="Training and Placement.mp4" muted loop></video>
+        <div class="card-overlay"><span>Training and Placement</span></div>
+      </div>
+       <div class="card" data-title="Diksharambh" data-video="Diksharambh.mp4">
+        <video class="card-video" src="Diksharambh.mp4" muted loop></video>
+        <div class="card-overlay"><span>Diksharambh</span></div>
+      </div>
+      </div>
+
+</section>
+<!-- CULTURAL -->
+  <section class="movie-row" data-category="Cultural">
+    <h2>Cultural Events</h2>
+    <div>Singing Videos 
+
+    </div>
+
+    <div class="row-posters">
+      <div class="card" data-title="Liberal" data-video="Liberal.mp4">
+        <video class="card-video" src="Liberal.mp4" muted loop></video>
+  <div class="card-overlay"><span>Liberal Singing Performance</span></div>
+  </div>
+
+      <div class="card" data-title="marathi mashup" data-video="Marathi mashup.mp4">
+        <video class="card-video" src="Marathi mashup.mp4" muted loop></video>
+        <div class="card-overlay"><span>Udaan Performanance</span></div>
+      </div>
+
+
+      <div class="card" data-title="Shivtandav" data-video="Shivtandav.mp4">
+        <video class="card-video" src="Shivtandav.mp4" muted loop></video>
+        <div class="card-overlay"><span>ShivTandav</span></div>
+      </div>
+
+      <div class="card" data-title="vithu mauli" data-video="vithu mauli.mp4">
+        <video class="card-video" src="vithu mauli.mp4" muted loop></video>
+        <div class="card-overlay"><span>Vithu Mauli songs</span></div>
+      </div>
+
+      <div class="card" data-title="bolo na" data-video="bolo na.mp4">
+        <video class="card-video" src="bolo na.mp4" muted loop></video>
+        <div class="card-overlay"><span>Recorded By Zeal Studio</span></div>
+      </div>
+      <div class="card" data-title="Agar tum sath ho" data-video="Agar tum sath ho.mp4">
+        <video class="card-video" src="Agar tum sath ho.mp4" muted loop></video>
+  <div class="card-overlay"><span>Agar Tum Sath Ho</span></div>
+  </div>
+      </div>
+
+    
+    <div> Dance videos</div>
+    <div class="row-posters">
+    <div class="card" data-title="Dance audition" data-video="Dance audition.mp4">
+        <video class="card-video" src="Dance audition.mp4" muted loop></video>
+        <div class="card-overlay"><span>Dance audition</span></div>
+      </div>
+
+      <div class="card" data-title="Freshers Party dance glimps" data-video="Freshers Party dance glimps.mp4">
+        <video class="card-video" src="Freshers Party dance glimps.mp4" muted loop></video>
+        <div class="card-overlay"><span>Freshers Party dance glimps</span></div>
+      </div>
+
+      <div class="card" data-title="Bollywood Vibes" data-video="Bollywood Vibes.mp4">
+        <video class="card-video" src="Bollywood Vibes.mp4" muted loop></video>
+        <div class="card-overlay"><span>Bollywood Vibes</span></div>
+      </div>
+
+      <div class="card" data-title="Prem ki naya" data-video="Prem ki naya.mp4">
+        <video class="card-video" src="Prem ki naya.mp4" muted loop></video>
+        <div class="card-overlay"><span>Prem ki naya</span></div>
+      </div>
+
+      <div class="card" data-title="mashup" data-video="mashup.mp4">
+        <video class="card-video" src="mashup.mp4" muted loop></video>
+        <div class="card-overlay"><span>Mashup</span></div>
+      </div>
+      <div class="card" data-title="Hanuman Jayanti" data-video="Hanuman Jayanti.mp4">
+        <video class="card-video" src="Hanuman Jayanti.mp4" muted loop></video>
+        <div class="card-overlay"><span>Hanuman Jayanti</span></div>
+      </div>
+      </div>
+
+      <div>College Events</div>
+      <div class="row-posters">
+    <div class="card" data-title="Garba night" data-video="Garba night.mp4">
+        <video class="card-video" src="Garba night.mp4" muted loop></video>
+        <div class="card-overlay"><span>Garba Night</span></div>
+      </div>
+
+      <div class="card" data-title="Diwali Party" data-video="Diwali Party.mp4">
+        <video class="card-video" src="Diwali Party.mp4" muted loop></video>
+        <div class="card-overlay"><span>Diwali Party</span></div>
+      </div>
+
+      <div class="card" data-title="Freshers Party" data-video="Freshers Party.mp4">
+        <video class="card-video" src="Freshers Party.mp4" muted loop></video>
+        <div class="card-overlay"><span>Freshers Party</span></div>
+      </div>
+
+      <div class="card" data-title="Dusshera" data-video="Dusshera.mp4">
+        <video class="card-video" src="Dusshera.mp4" muted loop></video>
+        <div class="card-overlay"><span>Dusshera</span></div>
+      </div>
+
+      <div class="card" data-title="Fests" data-video="Fests.mp4">
+        <video class="card-video" src="Fests.mp4" muted loop></video>
+        <div class="card-overlay"><span>Fests</span></div>
+      </div>
+
+       <div class="card" data-title="independance day" data-video="independance day.mp4">
+        <video class="card-video" src="independance day.mp4" muted loop></video>
+        <div class="card-overlay"><span>Independance day</span></div>
+      </div>
+      </div>
+
+
+
+
+  </section>
+
+
+
+  <!-- ROW: Sports -->
+  <section class="movie-row" data-category="Sports">
+    <h2>Sports</h2>
+     <div class="row-posters">
+      <div class="card" data-title="football" data-video="football.mp4">
+        <video class="card-video" src="football.mp4" muted loop></video>
+  <div class="card-overlay"><span>Football</span></div>
+  </div>
+
+      <div class="card" data-title="Rifle Shooting" data-video="Rifle Shooting.mp4">
+        <video class="card-video" src="Rifle Shooting.mp4" muted loop></video>
+        <div class="card-overlay"><span>Rifle Shooting</span></div>
+      </div>
+
+
+      <div class="card" data-title="Vollyball" data-video="Vollyball.mp4">
+        <video class="card-video" src="Vollyball.mp4" muted loop></video>
+        <div class="card-overlay"><span>Vollyball</span></div>
+      </div>
+
+      <div class="card" data-title="Cricket" data-video="Cricket.mp4">
+        <video class="card-video" src="Cricket.mp4" muted loop></video>
+        <div class="card-overlay"><span>Cricket</span></div>
+      </div>
+
+      <div class="card" data-title="Bike Riding" data-video="Bike Riding.mp4">
+        <video class="card-video" src="Bike Riding.mp4" muted loop></video>
+        <div class="card-overlay"><span>Bike Riding</span></div>
+      </div>
+
+      
+      <div class="card" data-title="Chess" data-video="Chess.mp4">
+        <video class="card-video" src="Chess.mp4" muted loop></video>
+  <div class="card-overlay"><span>Chess</span></div>
+  </div>
+      </div>
+
+     <!-- ===== SUPPORT LINKS SECTION ===== -->
+<section class="support-section">
+  <div class="support-links">
+    <a href="#" id="openHelp">Help Center</a> |
+    <a href="#" id="openFAQ">FAQ</a> |
+    <a href="#" id="openContact">Contact Us</a> |
+    <a href="#" id="openTerms">Terms of Use</a>
+  </div>
+</section>
+
+<!-- ===== HELP CENTER BOX ===== -->
+<div id="helpBox" class="support-box" aria-hidden="true">
+  <div class="support-content">
+    <button class="support-close" aria-label="Close">&times;</button>
+    <h2>Help Center</h2>
+    <p>We’re here to assist you! You can reach us through the options below:</p>
+    <ul>
+      <li>📞 <strong>Call:</strong> +91-9876543210</li>
+      <li>📧 <strong>Email:</strong> help@zealflix.com</li>
+      <li>🕓 <strong>Hours:</strong> 9 AM – 6 PM (Mon–Sat)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== FAQ BOX ===== -->
+<div id="faqBox" class="support-box" aria-hidden="true">
+  <div class="support-content">
+    <button class="support-close" aria-label="Close">&times;</button>
+    <h2>Frequently Asked Questions</h2>
+    <ul>
+      <li><strong>Q:</strong> How do I watch videos?<br><strong>A:</strong> Sign in to your account to access all videos.</li>
+      <li><strong>Q:</strong> I forgot my password.<br><strong>A:</strong> Use the “Forgot Password” link on the Sign-in page.</li>
+      <li><strong>Q:</strong> Is this platform free?<br><strong>A:</strong> Yes, ZealFlix is completely free for students.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== CONTACT BOX ===== -->
+<div id="contactBox" class="support-box" aria-hidden="true">
+  <div class="support-content">
+    <button class="support-close" aria-label="Close">&times;</button>
+    <h2>Contact Us</h2>
+    <p>If you have any feedback or queries, feel free to reach out!</p>
+    <form id="contactForm">
+      <label for="contactName">Name</label>
+      <input type="text" id="contactName" placeholder="Enter your name" required>
+      <label for="contactEmail">Email</label>
+      <input type="email" id="contactEmail" placeholder="Enter your email" required>
+      <label for="contactMsg">Message</label>
+      <textarea id="contactMsg" rows="4" placeholder="Type your message..." required></textarea>
+      <button type="submit" class="support-submit">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<!-- ===== TERMS BOX ===== -->
+<div id="termsBox" class="support-box" aria-hidden="true">
+  <div class="support-content">
+    <button class="support-close" aria-label="Close">&times;</button>
+    <h2>Terms of Use</h2>
+    <p>By using ZealFlix, you agree to the following terms:</p>
+    <ul>
+      <li>Use the content for educational purposes only.</li>
+      <li>Do not share your login credentials.</li>
+      <li>Respect copyright and other students’ privacy.</li>
+      <li>Violations may result in restricted access.</li>
+    </ul>
+  </div>
+</div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 ZealFlix | Zeal College</p>
+    </div>
+  </footer>
+
+  <!-- VIDEO / IMAGE MODAL -->
+  <div id="mediaModal" class="modal" aria-hidden="true">
+    <button class="modal-close" aria-label="Close">&times;</button>
+    <div class="modal-content">
+      <video id="modalVideo" controls></video>
+      <img id="modalImage" alt="" style="display:none;">
+      <div class="modal-caption" id="modalCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
